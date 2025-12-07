@@ -1,0 +1,136 @@
+*{
+    margin: 100px 100px;
+    background-color: black;
+}
+
+#firstcontainer{
+    background-color: black;
+    display: grid;
+    grid-template-areas: 
+    'cb cb cb cb cb '
+    'as mn mn mn mn'
+    'rp rp rp rp rp';
+    gap: 10px;
+    padding: 10px;
+}
+
+.style{
+    background-color: rgb(0, 0, 0);
+    border: 1px solid red
+}
+
+.background{
+    background-color: black;
+}
+
+.image{
+    background-image: url(images/stimage2.jpg);
+    background-size:cover;
+    background-position: -5px -30px;
+    box-shadow: 5px 5px rgba(255, 0, 0, 0.173)
+}
+
+#cb{
+    grid-area: cb;
+    height: 200px;
+    width: 1fr;
+    margin: 3px 3px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    
+}
+
+.texto{
+    font-size: 80px;
+    font-family: 'ITC Benguiat', sans-serif;;
+    color: red;
+    text-transform: uppercase;
+    text-shadow: 
+    0 0 5px #FF0000,   /* Brilho interno menor e mais intenso */
+    0 0 10px #FF0000,  /* Brilho médio */
+    0 0 10px #FF0000,  /* Brilho maior e mais espalhado */
+    0 0 40px #FF0000,  /* Brilho externo suave */
+    0 0 80px #FF0000;  /* Brilho mais difuso */
+}
+
+.textoas{
+    margin: 0px 0px;
+}
+
+
+#as{
+    grid-area: as;
+    height: 400px;
+    width: 400px;
+    margin: 3px 3px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.assons{
+    height: 100px;
+    width: 350px;
+    margin: 0px 0px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    box-shadow: 5px 5px red;
+}
+
+#mn{
+    grid-area: mn;
+    height: 400px;
+    width: 1235px;
+    margin: 3px 3px;
+    display: flex;
+    border: 1px solid rgb(255, 0, 0);
+}
+
+/* .mnsons{ */
+    /* margin: 20px 20px; */
+    /* width: 1250px; */
+    /* height: 360px; */
+/* } */
+
+
+#rp{
+    grid-area: rp;
+    height: 300px;
+    margin: 3px 3px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 10px 10px;
+}
+
+.rpsons{
+    width: 310px;
+    height: 280px;
+    margin: 10px 10px;
+}
+
+#rpcenter{
+    height: 280px;
+    width: 930px;
+    margin: 10px 10px;
+    background-image: url(images/mundo_invertido.webp);
+    background-size: cover;
+    background-position: 0px -80px;
+    box-shadow: 5px 5px rgba(255, 0, 0, 0.173)
+}
+
+#firstrpson{
+    background-image: url(images/vecna.jpg);
+    background-size: cover;
+    box-shadow: 5px 5px rgba(255, 0, 0, 0.173)
+}
+
+#secondrpson{
+    background-image: url(images/Eleven5.webp);
+    background-size: cover;
+    box-shadow: 5px 5px rgba(255, 0, 0, 0.173)
+}
